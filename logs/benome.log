@@ -1,0 +1,20 @@
+INFO:     Started server process [10889]
+INFO:     Waiting for application startup.
+2026-03-09 02:43:07,295 INFO benome_api.main - Application startup complete
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8200 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56505 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56506 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56540 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56682 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56686 - "GET /auth/sso?token=eyJ1IjoiYmVuYmVuYnViZW4iLCJyIjoiYWRtaW4iLCJlIjoxNzcyOTk1NDIzLCJuIjoiY2JhNjIzYjcwZDNhNzY3ZiJ9Ljg4ZGMwYzhhYzY4OWMwMzQ0YTFlNGQ3NWQ4MjM3MzIxYzcwOTBiYzhiOGUxNGE5YTI5ZjRhMDQ3MzBjMjQxNWE%3D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56686 - "GET /admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56687 - "GET /api/properties HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56686 - "GET /api/statistics/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56687 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56693 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-03-09 02:43:18,800 INFO benome_api.main - Application shutdown complete
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10889]

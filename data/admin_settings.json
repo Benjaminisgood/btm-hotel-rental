@@ -1,0 +1,10 @@
+{
+  "platform_name": "Benome Test",
+  "currency": "CNY",
+  "max_advance_days": 120,
+  "min_nights": 2,
+  "check_in_time": "15:00",
+  "check_out_time": "11:00",
+  "email_notifications": "enabled",
+  "sms_notifications": "disabled"
+}
